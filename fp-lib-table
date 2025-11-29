@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "ProPrj_ESP32-S3-MINI-1_Iteration-II_2025-11-29")(type "KiCad")(uri "$(KIPRJMOD)/ProPrj_ESP32-S3-MINI-1_Iteration-II_2025-11-29.pretty")(options "")(descr ""))
+)
